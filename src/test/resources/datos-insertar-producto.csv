@@ -1,0 +1,4 @@
+usuario,clave,nombreproducto,categoria,precio,mensajeEsperado
+admin,clave,glacitas,3,1.5,Se guardó de manera correcta el Producto
+admin,clave,"",2,8.2,Se guardó de manera correcta el Producto
+admin,clave,"",3,1.5,Nombre: Validation Error: Value is required.

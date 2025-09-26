@@ -1,0 +1,3 @@
+usuario,clave,nombreproducto,mensajeEsperado
+admin,clave,oreo,exitoso
+admin,clave,testt,No existe registros para la consulta

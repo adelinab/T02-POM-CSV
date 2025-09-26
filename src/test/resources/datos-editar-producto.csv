@@ -1,0 +1,3 @@
+usuario,clave,nombreproducto,categoria,precio,mensajeEsperado
+admin,clave,editar v2,2,7.2,Se actualizó de manera correcta el Producto
+admin,clave,"",5,1.5,Nombre: Validation Error: Value is required.
